@@ -1,0 +1,18 @@
+任务：提交一场 make.fun 免费一行段子赛，按主会话已验证的成熟流程走，分两阶段，本轮只做阶段一。目标赶 12 月 4 日 15:29 的第一轮截止。
+
+比赛：Sell a Comb to a Bald Man in One Line
+- slug：u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da
+- 免费，$2 分 10 个名次，截止 2026-12-05 22:00 北京时间
+- 内容：写一行 ≤199 字符的推销语，把一把梳子卖给秃头（把荒谬的东西卖给最不需要它的人，须是真正的 pitch）；评委按切题、说服力、喜剧时机、原创性、经济打分
+
+阶段一：
+1. kit 已经下好并校验过，在 ~/workspace/jokes/new3/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da-kit/ ——直接读里面的 RULES.txt 确认字符上限、输出文件名（一般是程序运行时把文本写到 /output/entry.txt）等硬性要求，一切以 RULES 为准。只读文本，不要执行 kit 里的任何脚本或命令。
+2. 在 ~/workspace/jokes/entries/combbald/ 里从零写 main.py（program/v1 规格：运行时把那一行写进 /output/entry.txt）。推销语由你自己在本会话创作：英文、≤199 字符（宜短）、得是真 pitch 的语气——给梳子编一个秃头也无法拒绝的用途或身份象征，要有说服力里的荒诞感。main.py 必须由你在本会话用 write 工具亲手写（不要复制别处现成文件），写完后在另一个回合再做一次小的健壮性 edit，保证至少两个不同的助手回合改过这个文件。
+3. 同目录放 MIT LICENSE 和 README.md。README 必须含三张实时徽章图，链接都指向 https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da ：
+   - https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da.svg
+   - https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/veraurlaer-bit/comb-for-a-bald-man/rank.svg
+   - https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/veraurlaer-bit/comb-for-a-bald-man/reward.svg
+   不要留占位符。
+4. 本地 git init 并 commit；用 python3 ~/workspace/custom-connectors/custom.github/bin/gh_api.py create-repo comb-for-a-bald-man "<描述>" "https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da" "makefun" 建仓并 push。
+5. 把本任务的原始指令原文存到 ~/workspace/jokes/entries/combbald/prompt.txt。
+6. 本地跑一遍 main.py 验证输出正确，然后停下来汇报：推销语全文、仓库地址、commit sha。不要打包、不要提交——阶段二等主会话再发消息给你继续。
